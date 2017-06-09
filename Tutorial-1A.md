@@ -12,29 +12,35 @@ Class ID : 19
 Lab assignment #1A
 
 ***
-**1. Create a Scala project **
+
+**1. Create a Scala project**
+
+
+***
 
 **In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.**
 
 ***
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201A/Documentation/1_1A.PNG)
 
-Created the scala project with SBT 
+**Created the scala project with SBT** 
 
 ***
-Implemented simple reverse of string letters program in scala using SBT by importing org.apache.commons library
+**Implemented simple reverse of string letters program in scala using SBT by importing org.apache.commons library**
 
-Build.Sbt file content
+***
+
+**Build.Sbt file content**
 
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201A/Documentation/7_1A.PNG)
 
 ***
-Source code:
+**Source code:**
 
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201A/Documentation/8_1A.PNG)
 
 ***
-Output:
+**Output:**
 
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201A/Documentation/9_1A.PNG)
 
@@ -55,13 +61,13 @@ Implemented simple string tokentizer in python by importing nltk package and add
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201A/Documentation/4_1A.png)
 
 ***
-Source Code:
+**Source Code:**
 
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201A/Documentation/5_1A.png)
 
 ***
 
-Output:
+**Output:**
 
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201A/Documentation/6_1A.PNG)
 
@@ -100,7 +106,7 @@ This wiki page is proof for I wrote report on wiki
 
 ***
 
-Iterations:
+**Iterations:**
 
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201A/Documentation/13_1A.PNG)
 
