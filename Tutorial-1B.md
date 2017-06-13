@@ -11,19 +11,23 @@ Class ID : 18
 Lab assignment #1B
 
 ***
-**1.	Generate the following NLP tasks for the following sentence manually **
+**1.	Generate the following NLP tasks for the following sentence manually**
 
 ***
 **NLP Tasks:**
-a.	The dog saw John in the park
+
+**a.	The dog saw John in the park**
+
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201B/Documentation/nlp1.PNG)
+
 ***
 
-b.	The little bear saw the fine fat trout in the rocky brook.
+**b.	The little bear saw the fine fat trout in the rocky brook.**
 
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201B/Documentation/nlp2.PNG)
 
 ***
+
 **2.	Create a NLP project for the following tasks using CoreNLP**
 
 **Input: Choose Dataset from the sheets**
