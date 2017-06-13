@@ -119,6 +119,6 @@ This wiki page is proof for I wrote report on wiki
 ***
 **analytics graph**
 
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%201A/Documentation/graph.PNG)
+
 ***
-
-
