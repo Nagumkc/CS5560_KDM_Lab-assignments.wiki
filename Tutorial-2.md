@@ -11,6 +11,7 @@ Lab assignment #2
 
 ***
 **1.In Class Question**
+
 **Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text. Show your output in details.**
 
 **Input: The dog saw John in the park The little bear saw the fine fat trout in the rocky brook.**
@@ -31,6 +32,7 @@ Lab assignment #2
 
 ***
 **2.In Class Question**
+
 **Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).**
 
 ***
@@ -51,6 +53,7 @@ Output:
 
 ***
 **3.Take home Question**
+
 **Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.**
 ***
 
@@ -95,6 +98,7 @@ Question 3:Who type
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%202/Documentation/q3.PNG)
 
 Answer:
+
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%202/Documentation/q3_out.PNG)
 
 
