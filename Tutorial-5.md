@@ -166,3 +166,30 @@ FV3:
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%205/Documentation/2-d33.PNG)
 
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%205/Documentation/2-d33-2.PNG)
+
+***
+**Question and answer system**
+
+Question 1:
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%205/Documentation/2-1.PNG)
+
+Output:
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%205/Documentation/2-1Out.PNG)
+
+Question 2:
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%205/Documentation/2-2.PNG)
+
+Output:
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%205/Documentation/2-2%20out.PNG)
+
+Question 3:
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%205/Documentation/2-3.PNG)
+
+Output:
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%205/Documentation/2-3%20out.PNG)
