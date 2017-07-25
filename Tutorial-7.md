@@ -100,3 +100,25 @@ ii.Automatically create a set of individuals and  triplets from your dataset bas
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-4.PNG)
 
 ![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-5.PNG)
+
+
+***
+iii.Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results
+
+Created GUI and asking questions from there
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-14.PNG)
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-15.PNG)
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-16.PNG)
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-17.PNG)
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-18.PNG)
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-19.PNG)
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-20.PNG)
+
+![](https://github.com/Nagumkc/CS5560_KDM_Lab-assignments/blob/master/Lab%207/Documentation/2-21.PNG)
